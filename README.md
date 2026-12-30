@@ -346,6 +346,7 @@ Model Context Protocol (MCP) is an open protocol that standardizes how applicati
 
 ### Community Servers
 
+- [Altworthy](https://altworthy.com/agents) - Search for alternatives to Big Tech apps and compare their owners and prices with dated sources.
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Curated list of community servers
 - [MCP Server Registry](https://mcp-servers.org) - Searchable registry of public servers
 - Community Discord for sharing and discovering servers
